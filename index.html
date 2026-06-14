@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Atlas Invest — simplicidade de um banco com o poder de uma corretora" />
+  <title>Atlas Invest</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="antialiased bg-[#0A0A0A] text-white">
+  <div class="bg-chart" aria-hidden="true">
+    <svg viewBox="0 0 1000 500" preserveAspectRatio="none" role="img">
+      <polyline
+        fill="none"
+        stroke="rgba(255,255,255,0.08)"
+        stroke-width="5"
+        points="0,400 150,350 250,370 400,250 550,280 700,180 850,140 1000,80"
+      />
+    </svg>
+  </div>
+
+  <main class="container mx-auto px-5 pb-28 max-w-4xl">
+    <header class="flex items-center justify-between mb-8">
+      <div>
+        <h1 class="logo text-2xl font-extrabold tracking-tight">
+          ATLAS <span>INVEST</span>
+        </h1>
+        <p class="subtitle text-sm text-gray-400 mt-1">
+          A simplicidade de um banco, o poder de uma corretora.
+        </p>
+      </div>
+
+        <div class="avatar">
+            <img src="img/avatar.jpg" alt="Foto do usuário">
+        </div>
+    </header>
+
+    <section class="saldo-card p-6 rounded-xl bg-[#171717] border border-[#27272A]">
+      <h2 class="text-gray-300 text-sm">Patrimônio Total</h2>
+      <h3 class="text-3xl font-bold mt-2">R$ 12.450,87</h3>
+      <p class="lucro mt-3 text-green-500 flex items-center gap-2">
+        <i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>
+        <span>+8,4% neste mês</span>
+      </p>
+    </section>
+
+    <section class="acoes grid grid-cols-2 gap-4 mt-5">
+      <div class="acao p-4 rounded-xl bg-[#171717] border border-[#27272A] text-center hover:-translate-y-1 transition">
+        <i class="fa-solid fa-money-bill-transfer text-xl mb-2" aria-hidden="true"></i>
+        <div class="text-sm">Pix</div>
+      </div>
+
+      <div class="acao p-4 rounded-xl bg-[#171717] border border-[#27272A] text-center hover:-translate-y-1 transition">
+        <i class="fa-solid fa-credit-card text-xl mb-2" aria-hidden="true"></i>
+        <div class="text-sm">Pagar</div>
+      </div>
+
+      <div class="acao p-4 rounded-xl bg-[#171717] border border-[#27272A] text-center hover:-translate-y-1 transition">
+        <i class="fa-solid fa-chart-line text-xl mb-2" aria-hidden="true"></i>
+        <div class="text-sm">Investir</div>
+      </div>
+
+      <div class="acao p-4 rounded-xl bg-[#171717] border border-[#27272A] text-center hover:-translate-y-1 transition">
+        <i class="fa-solid fa-wallet text-xl mb-2" aria-hidden="true"></i>
+        <div class="text-sm">Carteira</div>
+      </div>
+    </section>
+
+    <section class="card mt-5 p-5 rounded-xl bg-[#171717] border border-[#27272A]">
+      <h2 class="text-lg font-semibold mb-3">Carteira de Investimentos</h2>
+
+      <div class="linha flex justify-between text-gray-300 mb-3">
+        <span>Tesouro Direto</span>
+        <span>R$ 3.500</span>
+      </div>
+
+      <div class="linha flex justify-between text-gray-300 mb-3">
+        <span>CDB</span>
+        <span>R$ 2.000</span>
+      </div>
+
+      <div class="linha flex justify-between text-gray-300">
+        <span>ETF</span>
+        <span>R$ 1.200</span>
+      </div>
+    </section>
+
+    <section class="card mt-5 p-5 rounded-xl bg-[#171717] border border-[#27272A]">
+      <h2 class="text-lg font-semibold mb-3">Meta Atual</h2>
+      <p class="text-gray-300 mb-3">✈️ Intercâmbio para o Canadá</p>
+
+      <div class="barra w-full h-3 bg-[#27272A] rounded-full overflow-hidden mb-2">
+        <div class="progresso h-full rounded-full" style="width:70%; background: linear-gradient(135deg,#3B82F6,#8B5CF6,#22D3EE)"></div>
+      </div>
+
+      <span class="text-sm text-gray-400">70% concluído</span>
+    </section>
+
+<section class="card">
+    <h2>Investimentos em Destaque</h2>
+
+    <div class="linha">
+        <span>CDB 110% CDI</span>
+        <span>+12,5% a.a.</span>
+    </div>
+
+    <div class="linha">
+        <span>Tesouro Selic</span>
+        <span>+14,2% a.a.</span>
+    </div>
+
+    <div class="linha">
+        <span>ETF S&P 500</span>
+        <span>+18,7%</span>
+    </div>
+
+<div class="mt-5">
+    <button class="invest-btn">
+        Começar a Investir
+    </button>
+</div>
+
+</section>
+
+    <section class="card mt-5 p-5 rounded-xl bg-[#171717] border border-[#27272A]">
+      <h2 class="text-lg font-semibold mb-3">Sugestão Atlas IA</h2>
+      <p class="text-gray-300">
+        Você possui aproximadamente R$ 1.200 parados em conta. Investindo esse valor em um CDB com liquidez diária,
+        seu dinheiro continua disponível e ainda gera rendimento.
+      </p>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-0 left-0 w-full bg-[#111111] border-t border-[#27272A] z-50" role="navigation" aria-label="Navegação principal">
+    <div class="max-w-4xl mx-auto px-5 flex justify-between py-3">
+      <a href="#" class="flex flex-col items-center text-xs text-white">
+        <i class="fa-solid fa-house mb-1" aria-hidden="true"></i>
+        <span>Início</span>
+      </a>
+
+      <a href="#" class="flex flex-col items-center text-xs text-white">
+        <i class="fa-solid fa-chart-line mb-1" aria-hidden="true"></i>
+        <span>Investir</span>
+      </a>
+
+      <a href="#" class="flex flex-col items-center text-xs text-[#8B5CF6]" aria-current="page">
+        <i class="fa-solid fa-gem mb-1" aria-hidden="true"></i>
+        <span>Atlas</span>
+      </a>
+
+      <a href="#" class="flex flex-col items-center text-xs text-white">
+        <i class="fa-solid fa-bullseye mb-1" aria-hidden="true"></i>
+        <span>Metas</span>
+      </a>
+
+      <a href="#" class="flex flex-col items-center text-xs text-white">
+        <i class="fa-solid fa-user mb-1" aria-hidden="true"></i>
+        <span>Perfil</span>
+      </a>
+    </div>
+  </nav>
+
+</body>
+</html>
